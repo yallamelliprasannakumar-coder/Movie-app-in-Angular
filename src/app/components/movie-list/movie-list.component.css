@@ -1,0 +1,17 @@
+.movie-list {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+
+img {
+  width: 30%;
+  height: 30px;
+  border-radius: 5px;
+}
+.movie-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
